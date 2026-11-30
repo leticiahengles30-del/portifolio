@@ -1,0 +1,346 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfólio | Letícia</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #fbf9ff;
+    color: #30283b;
+    line-height: 1.6;
+}
+
+header {
+    background: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee5f7;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    color: #7954b5;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+nav a {
+    text-decoration: none;
+    color: #51445f;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #956bd1;
+}
+
+section {
+    padding: 75px 10%;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-text {
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    color: #51347f;
+    line-height: 1.2;
+}
+
+.hero h1 span {
+    color: #a27bd5;
+}
+
+.hero p {
+    margin-top: 20px;
+    color: #71697c;
+    font-size: 18px;
+}
+
+.profile {
+    background: linear-gradient(135deg, #e8dcfa, #f9eafa);
+    width: 280px;
+    height: 280px;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 100px;
+    color: #7954b5;
+    box-shadow: 0 10px 30px #ddd0ed;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 25px;
+    background: #7954b5;
+    color: white;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #51347f;
+}
+
+.titulo {
+    font-size: 35px;
+    color: #51347f;
+    margin-bottom: 25px;
+}
+
+.sobre {
+    background: #f1eafa;
+}
+
+.sobre p {
+    font-size: 17px;
+    color: #655c70;
+    max-width: 850px;
+    margin-bottom: 15px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px #e9e1f1;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #7954b5;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #71697c;
+}
+
+.projeto {
+    border-left: 5px solid #a27bd5;
+}
+
+.contato {
+    background: linear-gradient(135deg, #eee6fb, #f9eafa);
+    text-align: center;
+    border-radius: 25px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #51347f;
+    color: white;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .profile {
+        width: 220px;
+        height: 220px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Meu Portfólio.</div>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre mim</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+    </nav>
+</header>
+
+<section class="hero" id="inicio">
+
+    <div class="hero-text">
+        <h1>Olá, eu sou a <span>Letícia!</span></h1>
+
+        <p>
+            Sou estudante do Ensino Médio e do curso técnico
+            em Desenvolvimento de Sistemas. Gosto de tecnologia,
+            criatividade e de transformar ideias em projetos.
+        </p>
+
+        <a href="#sobre" class="btn">Conheça meu portfólio</a>
+    </div>
+
+    <div class="profile">L</div>
+
+</section>
+
+<section class="sobre" id="sobre">
+
+    <h2 class="titulo">Sobre mim</h2>
+
+    <p>
+        Atualmente, estou concluindo o Ensino Médio junto com
+        o curso técnico em Desenvolvimento de Sistemas.
+        Durante minha formação, venho desenvolvendo conhecimentos
+        em programação, tecnologia e ferramentas digitais.
+    </p>
+
+    <p>
+        Também tive a oportunidade de realizar um estágio de
+        seis meses na secretaria de uma escola, onde desenvolvi
+        experiências com organização, atendimento e atividades
+        administrativas.
+    </p>
+
+    <p>
+        Sou uma pessoa curiosa, gosto de aprender coisas novas
+        e busco sempre desenvolver minhas habilidades.
+        Tenho interesse em tecnologia, educação e comunicação.
+    </p>
+
+</section>
+
+<section id="habilidades">
+
+    <h2 class="titulo">Minhas habilidades</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>💻 Desenvolvimento Web</h3>
+            <p>Conhecimentos em HTML, CSS e JavaScript.</p>
+        </div>
+
+        <div class="card">
+            <h3>📊 Excel</h3>
+            <p>Conhecimentos em planilhas e ferramentas Microsoft.</p>
+        </div>
+
+        <div class="card">
+            <h3>🧩 Organização</h3>
+            <p>Organização de tarefas e resolução de problemas.</p>
+        </div>
+
+        <div class="card">
+            <h3>🎨 Criatividade</h3>
+            <p>Criação de ideias, páginas e projetos digitais.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="projetos">
+
+    <h2 class="titulo">Meus projetos</h2>
+
+    <div class="cards">
+
+        <div class="card projeto">
+            <h3>FilaJá</h3>
+            <p>
+                Aplicativo desenvolvido com a proposta de
+                facilitar o gerenciamento de filas, conectando
+                clientes e empresas e proporcionando mais
+                organização e praticidade no atendimento.
+            </p>
+        </div>
+
+        <div class="card projeto">
+            <h3>Livraria da Leh</h3>
+            <p>
+                Projeto de desenvolvimento web com temática
+                literária, criado para apresentar livros de
+                maneira organizada e com uma identidade visual própria.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="contato">
+
+    <div class="contato">
+        <h2 class="titulo">Vamos conversar?</h2>
+
+        <p>
+            Obrigada por conhecer um pouco da minha trajetória!
+            Estou sempre aberta a aprender, desenvolver projetos
+            e conhecer novas oportunidades.
+        </p>
+
+        <a href="mailto:seuemail@exemplo.com" class="btn">
+            Entre em contato
+        </a>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 - Portfólio pessoal de Letícia</p>
+    <p>Feito com criatividade e dedicação 💜</p>
+</footer>
+
+</body>
+</html>
